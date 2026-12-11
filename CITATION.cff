@@ -2,7 +2,6 @@ cff-version: 1.2.0
 message: "If you use or cite this work, please use the metadata below."
 title: "Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность"
 abstract: "A philosophical and conceptual reconstruction of the Theory of Carrier-Free Onto-Information (OI) overcoming classical substantialism, reductive physicalism, and residual energy-information dualism through sheaf ontology, universal topos architecture, Landauer-limit thermodynamics of qualia, and non-forceful topological causation."
-type: article
 authors:
   - family-names: "Pankratov"
     given-names: "Anatoliy"
@@ -22,6 +21,16 @@ keywords:
   - "non-forceful causation"
   - "mental causation"
 repository-code: "https://github.com/a-pankratov/carrier-free-informational-monism"
+preferred-citation:
+  type: article
+  title: "Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность"
+  authors:
+    - family-names: "Pankratov"
+      given-names: "Anatoliy"
+      orcid: "https://orcid.org"
+  year: 2026
+  publisher:
+    name: "Zenodo"
 references:
   - type: article
     title: "Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation"
