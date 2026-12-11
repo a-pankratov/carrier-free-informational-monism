@@ -1,27 +1,41 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the following preprint:"
-title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit"
-version: 1.0.0
-date-released: 2026-12-03
-doi: "10.5281/zenodo.24807938"
-url: "https://github.com"
-license: CC-BY-4.0
+message: "If you use or cite this work, please use the metadata below."
+title: "Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность"
+abstract: "A philosophical and conceptual reconstruction of the Theory of Carrier-Free Onto-Information (OI) overcoming classical substantialism, reductive physicalism, and residual energy-information dualism through sheaf ontology, universal topos architecture, Landauer-limit thermodynamics of qualia, and non-forceful topological causation."
+type: article
 authors:
   - family-names: "Pankratov"
-    given-names: "Anatoly"
+    given-names: "Anatoliy"
+    orcid: "https://orcid.org"
+    email: "xapankratov@gmail.com"
     affiliation: "Independent Researcher, Moscow, Russia"
-preferred-citation:
-  type: generic
-  title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit"
-  authors:
-    - family-names: "Pankratov"
-      given-names: "Anatoly"
-  year: 2026
-  month: 12
-  date-released: 2026-12-03
-  version: "v1.0.0"
-  publisher:
-    name: "Zenodo"
-  doi: "10.5281/zenodo.24807938"
-  url: "https://doi.org"
-  notes: "Preprint"
+date-released: 2026-12-12
+version: "1.0.0"
+license: "CC-BY-4.0"
+keywords:
+  - "carrier-free onto-information"
+  - "ontic structural realism"
+  - "informational monism"
+  - "sheaf theory"
+  - "cech cohomology"
+  - "landauer limit"
+  - "non-forceful causation"
+  - "mental causation"
+repository-code: "https://github.com"
+references:
+  - type: article
+    title: "Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation"
+    authors:
+      - family-names: "Pankratov"
+        given-names: "Anatoliy"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.24793964"
+  - type: article
+    title: "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme (v1.1)"
+    authors:
+      - family-names: "Pankratov"
+        given-names: "Anatoliy"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.24891738"
