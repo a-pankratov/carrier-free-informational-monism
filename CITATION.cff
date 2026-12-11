@@ -5,7 +5,7 @@ abstract: "A philosophical and conceptual reconstruction of the Theory of Carrie
 authors:
   - family-names: "Pankratov"
     given-names: "Anatoliy"
-    orcid: "https://orcid.org"
+    orcid: "https://orcid.org/0009-0001-2072-1599"
     email: "xapankratov@gmail.com"
     affiliation: "Independent Researcher, Moscow, Russia"
 date-released: 2026-12-12
@@ -27,7 +27,7 @@ preferred-citation:
   authors:
     - family-names: "Pankratov"
       given-names: "Anatoliy"
-      orcid: "https://orcid.org"
+      orcid: "https://orcid.org/0009-0001-2072-1599"
   year: 2026
   publisher:
     name: "Zenodo"
@@ -37,7 +37,7 @@ references:
     authors:
       - family-names: "Pankratov"
         given-names: "Anatoliy"
-        orcid: "https://orcid.org"
+        orcid: "https://orcid.org/0009-0001-2072-1599"
     year: 2026
     doi: "10.5281/zenodo.24793964"
   - type: article
