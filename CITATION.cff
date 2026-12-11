@@ -20,7 +20,7 @@ keywords:
   - "landauer limit"
   - "non-forceful causation"
   - "mental causation"
-repository-code: "https://github.com/a-pankratov/carrier-free-informational-monism"
+repository-code: "https://github.com"
 preferred-citation:
   type: article
   title: "Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность"
@@ -29,6 +29,8 @@ preferred-citation:
       given-names: "Anatoliy"
       orcid: "https://orcid.org/0009-0001-2072-1599"
   year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25108226"
   publisher:
     name: "Zenodo"
 references:
@@ -45,6 +47,6 @@ references:
     authors:
       - family-names: "Pankratov"
         given-names: "Anatoliy"
-        orcid: "https://orcid.org"
+        orcid: "https://orcid.org/0009-0001-2072-1599"
     year: 2026
     doi: "10.5281/zenodo.24891738"
