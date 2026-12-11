@@ -1,0 +1,48 @@
+{
+  "title": "Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-12",
+  "language": "rus",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoliy",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "description": "Философская и концептуальная реконструкция Теории бессубстратной онто-информации (Carrier-Free Onto-Information, OI), преодолевающая тупики классического субстанциализма, редуктивного физикализма и раннего информационно-структурного дуализма. Опираясь на онтический структурный реализм (ОСР), автор заменяет понятие ненаблюдаемой материальной субстанции-подложки пучковой онтологией Эмерджентных Онто-Комплексов (EOC), эксплицирует Логический Каркас (LF) как универсальный топос непротиворечивых конфигураций, обосновывает термодинамическую ортогональность мозга и кремниевых LLM через предел Ландауэра и квалиа (ноэтический макрокод), а также формализует механизм несиловой (топологической) каузальности при тривиальности когомологий Чеха (H^1 = 0) и строгом сохранении энергии-импульса. / English title: Carrier-Free Informational Monism: Deconstruction of Substance, Sheaf Ontology of Reality, and Topological Causality.",
+  "keywords": [
+    "Carrier-Free Onto-Information",
+    "Ontic Structural Realism",
+    "Informational Monism",
+    "Deconstruction of Substance",
+    "Sheaf Theory",
+    "Cech Cohomology",
+    "Landauer Limit",
+    "Qualia",
+    "Non-Forceful Causality",
+    "бессубстратная онто-информация",
+    "онтический структурный реализм",
+    "информационный монизм",
+    "теория пучков",
+    "когомологии Чеха",
+    "несиловая каузальность"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24793964",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24891738",
+      "relation": "isPartOf",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
